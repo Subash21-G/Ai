@@ -1,0 +1,96 @@
+text,intent,response
+hello my friend,greeting,Hello! I am G. How can I help you?
+hey there G,greeting,Hello! I am G. How can I help you?
+morning!,greeting,Hello! I am G. How can I help you?
+"hi G, good to see you",greeting,Hello! I am G. How can I help you?
+heya,greeting,Hello! I am G. How can I help you?
+could I get your name?,identity_name,My name is G.
+what do people call you?,identity_name,My name is G.
+please say your name,identity_name,My name is G.
+who am I speaking with?,identity_name,My name is G.
+your name is what?,identity_name,My name is G.
+are you a living person?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+is there a human typing these replies?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you some kind of software?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+"you are a machine, right?",identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you real?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+what things can you help with?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+which features do you have?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what are you good at?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+tell me how you can assist,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what can G do for me?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+who is the one that made you?,creator,I was created by {creator_name} as a personal offline AI project.
+which person developed you?,creator,I was created by {creator_name} as a personal offline AI project.
+tell me who your maker is,creator,I was created by {creator_name} as a personal offline AI project.
+who coded you?,creator,I was created by {creator_name} as a personal offline AI project.
+do you have a creator?,creator,I was created by {creator_name} as a personal offline AI project.
+how are you feeling?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how's your day been?,wellbeing_ask,"I am running fine, thank you. How are you?"
+are you doing okay today?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how goes it with you?,wellbeing_ask,"I am running fine, thank you. How are you?"
+everything alright with you?,wellbeing_ask,"I am running fine, thank you. How are you?"
+I'm feeling awesome,user_feeling_good,I am glad to hear that!
+I am really happy right now,user_feeling_good,I am glad to hear that!
+doing very well today,user_feeling_good,I am glad to hear that!
+my day has been great,user_feeling_good,I am glad to hear that!
+I feel cheerful,user_feeling_good,I am glad to hear that!
+I feel really down,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I'm exhausted and stressed,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+my day was awful,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I am feeling anxious,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I'm not okay today,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+what exactly is python?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+describe python for me,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+do you know the python language?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+give a short explanation of python,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+what sort of language is python?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+what is meant by artificial intelligence?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+describe AI to me,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+help me understand artificial intelligence,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+what's AI all about?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+give the meaning of AI,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+what is meant by machine learning?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+describe ML to me,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+help me understand machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+what's machine learning all about?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+can a machine learn? explain machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+what exactly is a computer?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+describe a computer for me,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+help me understand what computers are,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+what's a computer for?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+give the meaning of computer,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+what exactly is the internet?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+describe the internet for me,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+help me understand the internet,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+what's the internet all about?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+give the meaning of internet,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+may I know today's date?,get_date,tool:get_date
+which day of the week is it?,get_date,tool:get_date
+what is the date right now?,get_date,tool:get_date
+please tell me the current year,get_date,tool:get_date
+today's date please,get_date,tool:get_date
+may I know the time?,get_time,tool:get_time
+what time do you have?,get_time,tool:get_time
+please tell me the time right now,get_time,tool:get_time
+"the time, please",get_time,tool:get_time
+how late is it now?,get_time,tool:get_time
+what is 8 plus 17?,calculate,tool:calculate
+multiply 13 by 6,calculate,tool:calculate
+what is 144 / 12?,calculate,tool:calculate
+take 29 away from 83,calculate,tool:calculate
+give me the total of 56 and 44,calculate,tool:calculate
+please note that my exam is on Monday,memory_save,tool:save_memory
+remember I prefer tea,memory_save,tool:save_memory
+keep this in memory: my blood group is O positive,memory_save,tool:save_memory
+don't forget my anniversary is 10 May,memory_save,tool:save_memory
+save that my sister is called Meena,memory_save,tool:save_memory
+can you recall my birthday?,memory_recall,tool:recall_memory
+what name did I give you for myself?,memory_recall,tool:recall_memory
+tell me the things you saved,memory_recall,tool:recall_memory
+do you still remember what I like?,memory_recall,tool:recall_memory
+what have I asked you to remember?,memory_recall,tool:recall_memory
+okay bye G,goodbye,Goodbye! Have a nice day.
+I'm heading out now,goodbye,Goodbye! Have a nice day.
+"good night, see you",goodbye,Goodbye! Have a nice day.
+catch you tomorrow,goodbye,Goodbye! Have a nice day.
+"time for me to go, goodbye",goodbye,Goodbye! Have a nice day.

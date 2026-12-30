@@ -1,0 +1,44 @@
+# Settings for the G AI Agent web app. Streamlit reads this file when it starts.
+
+[server]
+# Listen on this computer only, so others on the network cannot open G.
+address = "localhost"
+# Largest upload in MB (tools.py also checks the size before saving).
+maxUploadSize = 2
+# Do not ask for an email address the first time Streamlit runs.
+showEmailPrompt = false
+
+[browser]
+# Send no usage statistics: G works without the internet.
+gatherUsageStats = false
+
+[client]
+# Hide developer menu entries; the Settings entry (theme) stays.
+toolbarMode = "viewer"
+# Show the kind of error only, not a full traceback, and no web-search links.
+showErrorDetails = "type"
+showErrorLinks = false
+
+[runner]
+# Only write what the code asks to be written.
+magicEnabled = false
+
+[theme]
+# Both fonts are bundled with Streamlit, so nothing is downloaded.
+headingFont = "serif"
+baseRadius = "medium"
+
+# Light and dark are both defined, so the menu at the top right can switch.
+[theme.light]
+primaryColor = "#007780"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef5f5"
+textColor = "#16262b"
+linkColor = "#00696f"
+
+[theme.dark]
+primaryColor = "#00858f"
+backgroundColor = "#101b1f"
+secondaryBackgroundColor = "#182a30"
+textColor = "#e7eff0"
+linkColor = "#5cc8cb"

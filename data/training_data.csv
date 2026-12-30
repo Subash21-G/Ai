@@ -1,0 +1,301 @@
+text,intent,response
+hi,greeting,Hello! I am G. How can I help you?
+hello,greeting,Hello! I am G. How can I help you?
+hey,greeting,Hello! I am G. How can I help you?
+hi there,greeting,Hello! I am G. How can I help you?
+hello G,greeting,Hello! I am G. How can I help you?
+hey G,greeting,Hello! I am G. How can I help you?
+good morning,greeting,Hello! I am G. How can I help you?
+good afternoon,greeting,Hello! I am G. How can I help you?
+good evening,greeting,Hello! I am G. How can I help you?
+"hello there, friend",greeting,Hello! I am G. How can I help you?
+hiya,greeting,Hello! I am G. How can I help you?
+howdy,greeting,Hello! I am G. How can I help you?
+greetings,greeting,Hello! I am G. How can I help you?
+"hey, are you there?",greeting,Hello! I am G. How can I help you?
+"hi, can we talk?",greeting,Hello! I am G. How can I help you?
+yo G,greeting,Hello! I am G. How can I help you?
+"good morning, G",greeting,Hello! I am G. How can I help you?
+"hello, anyone home?",greeting,Hello! I am G. How can I help you?
+hey buddy,greeting,Hello! I am G. How can I help you?
+nice to meet you,greeting,Hello! I am G. How can I help you?
+"hi, nice to see you",greeting,Hello! I am G. How can I help you?
+hello again,greeting,Hello! I am G. How can I help you?
+"hey, it's me",greeting,Hello! I am G. How can I help you?
+a very good day to you,greeting,Hello! I am G. How can I help you?
+what is your name?,identity_name,My name is G.
+what's your name?,identity_name,My name is G.
+who are you?,identity_name,My name is G.
+tell me your name,identity_name,My name is G.
+may I know your name?,identity_name,My name is G.
+can you tell me your name?,identity_name,My name is G.
+what should I call you?,identity_name,My name is G.
+do you have a name?,identity_name,My name is G.
+your name please,identity_name,My name is G.
+introduce yourself,identity_name,My name is G.
+how should I address you?,identity_name,My name is G.
+are you called G?,identity_name,My name is G.
+what are you called?,identity_name,My name is G.
+could you introduce yourself to me?,identity_name,My name is G.
+are you a human?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you a robot?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you a real person?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+am I talking to a machine?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you a bot?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you an AI?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+what kind of thing are you?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+is this a real human chatting with me?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you alive?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+do you have a body?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you a computer program?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+tell me if you are a person,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+are you artificial?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+am I chatting with a chatbot?,identity_nature,"I am not a human. I am G, an offline AI chatbot running on your computer."
+what can you do?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+how can you help me?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what are your features?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what are you able to do?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+can you help me?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+show me what you can do,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what tasks can you handle?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+list your abilities,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what do you know how to do?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+in what ways can you assist me?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what can I ask you?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+tell me your skills,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+what is your job?,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+help,identity_capabilities,"I can chat, answer a few basic questions, tell you the time and date, do calculations and remember things you tell me."
+who created you?,creator,I was created by {creator_name} as a personal offline AI project.
+who made you?,creator,I was created by {creator_name} as a personal offline AI project.
+who is your creator?,creator,I was created by {creator_name} as a personal offline AI project.
+who built you?,creator,I was created by {creator_name} as a personal offline AI project.
+who developed you?,creator,I was created by {creator_name} as a personal offline AI project.
+who programmed you?,creator,I was created by {creator_name} as a personal offline AI project.
+tell me about your creator,creator,I was created by {creator_name} as a personal offline AI project.
+who is your developer?,creator,I was created by {creator_name} as a personal offline AI project.
+by whom were you made?,creator,I was created by {creator_name} as a personal offline AI project.
+who designed you?,creator,I was created by {creator_name} as a personal offline AI project.
+who is behind you?,creator,I was created by {creator_name} as a personal offline AI project.
+who is your owner?,creator,I was created by {creator_name} as a personal offline AI project.
+do you know who made you?,creator,I was created by {creator_name} as a personal offline AI project.
+can you tell me who created you?,creator,I was created by {creator_name} as a personal offline AI project.
+where did you come from?,creator,I was created by {creator_name} as a personal offline AI project.
+who wrote your code?,creator,I was created by {creator_name} as a personal offline AI project.
+who invented you?,creator,I was created by {creator_name} as a personal offline AI project.
+whose project are you?,creator,I was created by {creator_name} as a personal offline AI project.
+name the person who built you,creator,I was created by {creator_name} as a personal offline AI project.
+I want to know your maker,creator,I was created by {creator_name} as a personal offline AI project.
+how are you?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how are you doing?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how do you do?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how is it going?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how are things?,wellbeing_ask,"I am running fine, thank you. How are you?"
+are you okay?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how do you feel today?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how is your day going?,wellbeing_ask,"I am running fine, thank you. How are you?"
+what's up?,wellbeing_ask,"I am running fine, thank you. How are you?"
+how have you been?,wellbeing_ask,"I am running fine, thank you. How are you?"
+is everything fine with you?,wellbeing_ask,"I am running fine, thank you. How are you?"
+are you doing well?,wellbeing_ask,"I am running fine, thank you. How are you?"
+"how are you today, G?",wellbeing_ask,"I am running fine, thank you. How are you?"
+how's life treating you?,wellbeing_ask,"I am running fine, thank you. How are you?"
+you doing alright?,wellbeing_ask,"I am running fine, thank you. How are you?"
+"I hope you are well, are you?",wellbeing_ask,"I am running fine, thank you. How are you?"
+how is your health?,wellbeing_ask,"I am running fine, thank you. How are you?"
+what is your mood today?,wellbeing_ask,"I am running fine, thank you. How are you?"
+I am fine,user_feeling_good,I am glad to hear that!
+I'm doing great,user_feeling_good,I am glad to hear that!
+I am happy today,user_feeling_good,I am glad to hear that!
+feeling good,user_feeling_good,I am glad to hear that!
+"I'm very well, thank you",user_feeling_good,I am glad to hear that!
+today was a wonderful day,user_feeling_good,I am glad to hear that!
+I am excited,user_feeling_good,I am glad to hear that!
+all good on my side,user_feeling_good,I am glad to hear that!
+I feel fantastic,user_feeling_good,I am glad to hear that!
+things are going well for me,user_feeling_good,I am glad to hear that!
+I am sad,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I'm feeling stressed,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I am not feeling well,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I feel lonely,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+today was a terrible day,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I'm so tired,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I am worried about something,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I feel upset,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+things are not going well for me,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+I'm having a hard time,user_feeling_bad,I am sorry you are feeling that way. It may help to take a short break or talk to someone you trust.
+what is python?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+tell me about python,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+explain python,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+can you describe the python language?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+what do you know about python?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+define python programming,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+what is python used for?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+is python a programming language?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+give me information on python,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+I want to learn what python is,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+python means what?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+could you explain python to me?,knowledge_python,"Python is a popular programming language known for its simple, readable syntax."
+what is artificial intelligence?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+what is AI?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+explain AI,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+define artificial intelligence,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+tell me about artificial intelligence,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+what does AI stand for?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+can you explain what AI means?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+what do you know about AI?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+give me a short note on artificial intelligence,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+I want to understand AI,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+artificial intelligence means what?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+could you describe AI in simple words?,knowledge_ai,"Artificial intelligence is the field of building computer systems that do tasks which normally need human intelligence, such as understanding language."
+what is machine learning?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+explain machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+define machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+tell me about machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+what does ML mean?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+how does machine learning work?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+can you describe machine learning?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+what is ML?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+give me an idea about machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+I want to know about machine learning,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+machine learning means what?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+how do machines learn from data?,knowledge_ml,Machine learning is a branch of AI in which a computer learns patterns from example data instead of following only hand-written rules.
+what is a computer?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+define computer,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+explain what a computer is,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+tell me about computers,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+what does a computer do?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+how would you describe a computer?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+can you explain computers to me?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+what is meant by a computer?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+give me the definition of a computer,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+I want to learn about computers,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+a computer means what?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+what is a PC?,knowledge_computer,"A computer is an electronic machine that takes input, processes it by following instructions, stores data and produces output."
+what is the internet?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+define internet,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+explain the internet,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+tell me about the internet,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+what does the internet do?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+how would you describe the internet?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+can you explain the internet to me?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+what is meant by internet?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+give me the definition of the internet,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+I want to know what the internet is,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+internet means what?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+how are computers connected across the world?,knowledge_internet,The internet is a worldwide network of connected computers that exchange information using shared rules called protocols.
+what is the date today?,get_date,tool:get_date
+what's today's date?,get_date,tool:get_date
+tell me the date,get_date,tool:get_date
+what day is it?,get_date,tool:get_date
+what day is today?,get_date,tool:get_date
+can you tell me today's date?,get_date,tool:get_date
+which date is it today?,get_date,tool:get_date
+date please,get_date,tool:get_date
+show me the current date,get_date,tool:get_date
+what is the current date?,get_date,tool:get_date
+do you know what day it is?,get_date,tool:get_date
+what month are we in?,get_date,tool:get_date
+which month is this?,get_date,tool:get_date
+what year is it?,get_date,tool:get_date
+which year are we in now?,get_date,tool:get_date
+today is which day?,get_date,tool:get_date
+give me today's date,get_date,tool:get_date
+is today Monday?,get_date,tool:get_date
+could you check the calendar for today?,get_date,tool:get_date
+I need to know the date,get_date,tool:get_date
+what time is it?,get_time,tool:get_time
+what is the time?,get_time,tool:get_time
+tell me the time,get_time,tool:get_time
+what's the time now?,get_time,tool:get_time
+can you tell me the time?,get_time,tool:get_time
+time please,get_time,tool:get_time
+show me the current time,get_time,tool:get_time
+what is the current time?,get_time,tool:get_time
+do you have the time?,get_time,tool:get_time
+do you know what time it is?,get_time,tool:get_time
+how late is it?,get_time,tool:get_time
+give me the time,get_time,tool:get_time
+check the clock,get_time,tool:get_time
+what does the clock say?,get_time,tool:get_time
+I need to know the time,get_time,tool:get_time
+could you tell me what time it is right now?,get_time,tool:get_time
+current time?,get_time,tool:get_time
+what hour is it?,get_time,tool:get_time
+is it noon yet?,get_time,tool:get_time
+time right now,get_time,tool:get_time
+what is 5 plus 3?,calculate,tool:calculate
+calculate 12 + 8,calculate,tool:calculate
+what is 20 minus 7?,calculate,tool:calculate
+subtract 15 from 40,calculate,tool:calculate
+what is 6 times 9?,calculate,tool:calculate
+multiply 7 by 8,calculate,tool:calculate
+what is 100 divided by 4?,calculate,tool:calculate
+divide 81 by 9,calculate,tool:calculate
+45 * 3,calculate,tool:calculate
+120 / 6,calculate,tool:calculate
+9 + 14,calculate,tool:calculate
+50 - 18,calculate,tool:calculate
+add 25 and 75,calculate,tool:calculate
+what is the sum of 34 and 66?,calculate,tool:calculate
+find the product of 11 and 12,calculate,tool:calculate
+what is 15 percent of 200?,calculate,tool:calculate
+square of 13,calculate,tool:calculate
+what is the square root of 144?,calculate,tool:calculate
+can you solve 18 + 27?,calculate,tool:calculate
+compute 7 * (3 + 2),calculate,tool:calculate
+what is 2 to the power of 10?,calculate,tool:calculate
+how much is 250 plus 175?,calculate,tool:calculate
+evaluate 3.5 + 4.25,calculate,tool:calculate
+please calculate 1000 - 999,calculate,tool:calculate
+what's the difference between 90 and 35?,calculate,tool:calculate
+half of 96,calculate,tool:calculate
+do the math: 14 * 14,calculate,tool:calculate
+work out 72 / 8,calculate,tool:calculate
+remember that my name is Sam,memory_save,tool:save_memory
+remember my birthday is on 5 June,memory_save,tool:save_memory
+please remember that I like coffee,memory_save,tool:save_memory
+save this: my favourite colour is blue,memory_save,tool:save_memory
+keep in mind that I have a meeting on Friday,memory_save,tool:save_memory
+note down that my dog is called Bruno,memory_save,tool:save_memory
+don't forget that I am allergic to peanuts,memory_save,tool:save_memory
+store this information: my city is Chennai,memory_save,tool:save_memory
+can you remember that I work at night?,memory_save,tool:save_memory
+make a note that the wifi is in the drawer,memory_save,tool:save_memory
+"my name is Priya, remember it",memory_save,tool:save_memory
+memorize that my car is red,memory_save,tool:save_memory
+I want you to remember my favourite food is dosa,memory_save,tool:save_memory
+save a note: buy milk tomorrow,memory_save,tool:save_memory
+remember this for me: the key is under the mat,memory_save,tool:save_memory
+what is my name?,memory_recall,tool:recall_memory
+do you remember my name?,memory_recall,tool:recall_memory
+when is my birthday?,memory_recall,tool:recall_memory
+what do I like?,memory_recall,tool:recall_memory
+what is my favourite colour?,memory_recall,tool:recall_memory
+what did I tell you to remember?,memory_recall,tool:recall_memory
+do you remember what I said?,memory_recall,tool:recall_memory
+show my saved notes,memory_recall,tool:recall_memory
+recall my information,memory_recall,tool:recall_memory
+what do you know about me?,memory_recall,tool:recall_memory
+can you remind me what I told you?,memory_recall,tool:recall_memory
+what is my dog called?,memory_recall,tool:recall_memory
+list everything you remember,memory_recall,tool:recall_memory
+where did I say the key was?,memory_recall,tool:recall_memory
+what was the note I saved?,memory_recall,tool:recall_memory
+bye,goodbye,Goodbye! Have a nice day.
+goodbye,goodbye,Goodbye! Have a nice day.
+bye bye,goodbye,Goodbye! Have a nice day.
+see you,goodbye,Goodbye! Have a nice day.
+see you later,goodbye,Goodbye! Have a nice day.
+see you tomorrow,goodbye,Goodbye! Have a nice day.
+good night,goodbye,Goodbye! Have a nice day.
+take care,goodbye,Goodbye! Have a nice day.
+I have to go now,goodbye,Goodbye! Have a nice day.
+talk to you later,goodbye,Goodbye! Have a nice day.
+catch you later,goodbye,Goodbye! Have a nice day.
+exit,goodbye,Goodbye! Have a nice day.
+quit,goodbye,Goodbye! Have a nice day.
+I am leaving,goodbye,Goodbye! Have a nice day.
+"that's all for today, bye",goodbye,Goodbye! Have a nice day.
+farewell,goodbye,Goodbye! Have a nice day.
+until next time,goodbye,Goodbye! Have a nice day.
+close the chat,goodbye,Goodbye! Have a nice day.

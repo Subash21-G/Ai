@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Trained models (recreate with train.py)
+models/*
+!models/.gitkeep
+
+# G's private memory database
+*.db
+*.sqlite3
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
